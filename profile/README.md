@@ -14,7 +14,7 @@
 
 ## Who we are
 
-Stansaq F.Z.C. develops and manages market access for a small number of manufacturing partners across the polymer, elastomer and industrial film sectors, operating from Sharjah with reach across the wider Middle East.
+Stansaq develops and manages market access for a small number of manufacturing partners across the polymer, elastomer and industrial film sectors, operating from U.A.E with reach across the wider Middle East.
 
 Rather than holding broad, undifferentiated stock, Stansaq works on a partner-by-partner basis: each principal is represented under a defined mandate covering specific product lines, applications and, in most cases, exclusivity within an agreed territory.
 
@@ -66,7 +66,7 @@ Served sectors: rubber · construction · medical · packaging · infrastructure
 <a href="mailto:info@stansaq.com">
   <img src="https://img.shields.io/badge/Email-2C8C5C?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
-<a href="https://www.linkedin.com">
+<a href="https://www.linkedin.com/in/syed-t-quadri-aa910127/">
   <img src="https://img.shields.io/badge/LinkedIn-C9A45C?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
@@ -80,6 +80,6 @@ Served sectors: rubber · construction · medical · packaging · infrastructure
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:C9A45C,50:2C8C5C,100:3E5C87&section=footer"/>
 
-<sub>© 2026 Stansaq F.Z.C. — Registered in the Sharjah Airport International Free Zone, U.A.E.</sub>
+<sub>© 2026 Stansaq — Registered in the Sharjah Airport International Free Zone, U.A.E.</sub>
 
 </div>
