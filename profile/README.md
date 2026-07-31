@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:3E5C87,50:2C8C5C,100:C9A45C&text=STANSAQ%20F.Z.C.&fontSize=40&fontAlignY=40&animation=fadeIn&fontColor=ffffff"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:3E5C87,50:2C8C5C,100:C9A45C&text=STANSAQ&fontSize=40&fontAlignY=40&animation=fadeIn&fontColor=ffffff"/>
 
 </div>
 
