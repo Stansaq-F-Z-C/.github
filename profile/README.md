@@ -6,7 +6,7 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Montserrat&weight=500&size=20&duration=3500&pause=1000&color=3E5C87&center=true&vCenter=true&width=800&lines=Representing+Specialist+Manufacturers+in+the+Middle+East;Polyurethane+Systems+%C2%B7+Industrial+Films+%C2%B7+Pipe+Relining;Sharjah+Airport+International+Free+Zone%2C+U.A.E."/>
+<img src="https://readme-typing-svg.herokuapp.com?font=Montserrat&weight=500&size=20&duration=3500&pause=1000&color=3E5C87&center=true&vCenter=true&width=800&lines=Representing+Specialist+Manufacturers+in+the+Middle+East;Polyurethane+Systems+%C2%B7+Industrial+Films+%C2%B7+Pipe+Relining;U.A.E."/>
 
 </div>
 
@@ -80,6 +80,6 @@ Served sectors: rubber · construction · medical · packaging · infrastructure
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:C9A45C,50:2C8C5C,100:3E5C87&section=footer"/>
 
-<sub>© 2026 Stansaq — Registered in the Sharjah Airport International Free Zone, U.A.E.</sub>
+<sub>© 2026 Stansaq — Registered in the U.A.E.</sub>
 
 </div>
